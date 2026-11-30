@@ -1,14 +1,15 @@
-﻿# SnapLight Website
+# SnapLight
 
-https://alima3s.github.io/Snap-Light/
+SnapLight is a free screenshot app for Windows 11: mark up captures and hide private text before you share them.
 
-Standalone static site for SnapLight.
+**[Get SnapLight 2.0 from the Microsoft Store](https://apps.microsoft.com/detail/9NBMRF04Q5VJ)**
 
-## Files
+Website: https://alima3s.github.io/Snap-Light/
+
+The 1.0.0 download under Releases is the old version. It is no longer updated.
+
+## Files of this website
 - `index.html`
 - `styles.css`
-- `SnapShotLogo.png`
-
-
-
-
+- `SnapLight-2.png`
+- `screenshots`
